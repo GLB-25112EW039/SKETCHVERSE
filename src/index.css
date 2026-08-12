@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+body {
+  background-color: #050507;
+  color: #E0E0E5;
+  overflow-x: hidden;
+  background-image: radial-gradient(circle at 50% 50%, #2A2A35 0%, transparent 70%);
+  min-height: 100vh;
+  font-family: 'Manrope', system-ui, sans-serif;
+}
+
+.font-playfair {
+  font-family: 'Playfair Display', serif;
+}
+
+.font-manrope {
+  font-family: 'Manrope', sans-serif;
+}
+
+.glass-panel {
+  background: #0A0A0F;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 100px rgba(0, 0, 0, 0.7), inset 0 0 40px rgba(255, 255, 255, 0.02);
+}
+
+.status-pill {
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+@keyframes gentle-bob {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-6px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    transform: translate(-50%, -50%) scale(1);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.9), 0 0 20px rgba(255, 255, 255, 0.5);
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.35);
+    box-shadow: 0 0 18px rgba(255, 255, 255, 1), 0 0 35px rgba(255, 255, 255, 0.8);
+  }
+}
+
+.fingertip-indicator {
+  position: absolute;
+  pointer-events: none;
+  z-index: 35;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  animation: pulse-glow 1.4s ease-in-out infinite;
+}
+

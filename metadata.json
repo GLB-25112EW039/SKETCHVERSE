@@ -1,0 +1,6 @@
+{
+  "name": "Sketch Verse",
+  "description": "An ethereal creative studio powered by hand tracking and gesture drawing.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
